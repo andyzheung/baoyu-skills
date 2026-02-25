@@ -11,7 +11,7 @@ description: EXTEND.md YAML schema for baoyu-image-gen user preferences
 ---
 version: 1
 
-default_provider: null      # google|openai|dashscope|null (null = auto-detect)
+default_provider: null      # google|openai|dashscope|doubao|null (null = auto-detect)
 
 default_quality: null       # normal|2k|null (null = use default: 2k)
 
@@ -23,6 +23,7 @@ default_model:
   google: null              # e.g., "gemini-3-pro-image-preview"
   openai: null              # e.g., "gpt-image-1.5"
   dashscope: null           # e.g., "z-image-turbo"
+  doubao: null              # e.g., "doubao-seedream-5-0-260128"
 ---
 ```
 
@@ -38,6 +39,7 @@ default_model:
 | `default_model.google` | string\|null | null | Google default model |
 | `default_model.openai` | string\|null | null | OpenAI default model |
 | `default_model.dashscope` | string\|null | null | DashScope default model |
+| `default_model.doubao` | string\|null | null | Doubao default model |
 
 ## Examples
 
@@ -62,5 +64,6 @@ default_model:
   google: "gemini-3-pro-image-preview"
   openai: "gpt-image-1.5"
   dashscope: "z-image-turbo"
+  doubao: "doubao-seedream-5-0-260128"
 ---
 ```
